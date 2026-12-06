@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudentFlow</title>
+  <link rel="stylesheet" href="./styles/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside>
+      <div class="brand"><span class="logo">SF</span><div><b>StudentFlow</b><small>Gestor de vida académica</small></div></div>
+      <nav>
+        <a class="nl" data-r="dashboard" href="#dashboard"><i>⌂</i>Dashboard</a>
+        <a class="nl" data-r="materias" href="#materias"><i>▯</i>Materias</a>
+        <a class="nl" data-r="tareas" href="#tareas"><i>☷</i>Tareas</a>
+        <a class="nl" data-r="calendario" href="#calendario"><i>▣</i>Calendario</a>
+      </nav>
+      <div id="extra"></div>
+    </aside>
+    <div class="main-col">
+      <header id="top"></header>
+      <main id="main"></main>
+    </div>
+  </div>
+  <dialog id="dlg"></dialog>
+  <script src="./BD/data.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
